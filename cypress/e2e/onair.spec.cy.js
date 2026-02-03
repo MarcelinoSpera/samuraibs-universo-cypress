@@ -6,6 +6,7 @@
 //   })
 // })
 
+//A O enderço foi comentado, pois foi adicionado no index.js
 // it('webpage deve estar online',function(){
 //   cy.visit('http://localhost:3000')
 
