@@ -114,7 +114,7 @@ describe('Cadastro', function () {
     })
 
 
-    context('Quando não preencho nenhum dos campos',function(){
+    context('Quando não preencho nenhum dos campos', function () {
 
         const alertMessages = [
             'Nome é obrigatório',
@@ -122,13 +122,13 @@ describe('Cadastro', function () {
             'Senha é obrigatória'
         ]
 
-        beforeEach(function(){
+        beforeEach(function () {
             signupPage.go()
             signupPage.submit()
         })
 
-        alertMessages.forEach(function(alert){
-            it('deve exibir' + alert.toLowerCase(), function(){
+        alertMessages.forEach(function (alert) {
+            it('deve exibir' + alert.toLowerCase(), function () {
                 signupPage.alertHaveText(alert)
             })
         })
